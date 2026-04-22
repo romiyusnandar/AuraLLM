@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+artifacts/
+cache_tokens/
+*.npy
+*.tmp
+
+.ipynb_checkpoints/
